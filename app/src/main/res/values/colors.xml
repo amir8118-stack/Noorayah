@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="noorayah_emerald">#FF0F6B5D</color>
+    <color name="noorayah_gold">#FFC6923A</color>
+    <color name="noorayah_cream">#FFFAF7F2</color>
+    <color name="noorayah_ink">#FF1B2420</color>
+    <color name="noorayah_night_bg">#FF0F171A</color>
+    <color name="noorayah_night_card">#FF172328</color>
+    <color name="noorayah_night_accent">#FF4FB3A2</color>
+    <color name="noorayah_white">#FFFFFFFF</color>
+</resources>

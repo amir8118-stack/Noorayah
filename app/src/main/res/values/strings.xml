@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">نورآیه</string>
+    <string name="app_tagline">نمایش آیه بعد از باز کردن گوشی</string>
+    <string name="tab_home">خانه</string>
+    <string name="tab_history">تاریخچه</string>
+    <string name="tab_settings">تنظیمات</string>
+    <string name="action_close">بستن</string>
+    <string name="action_next_ayah">آیه بعدی</string>
+    <string name="action_read_next">خواندم، آیه بعد</string>
+    <string name="action_pause_until_tomorrow">توقف تا فردا</string>
+    <string name="action_bookmark">نشان کردن</string>
+    <string name="action_bookmarked">نشان شده</string>
+    <string name="action_share">ارسال</string>
+    <string name="action_open_in_quran">ادامه در قرآن</string>
+    <string name="action_play_recitation">پخش تلاوت</string>
+    <string name="action_stop_recitation">توقف</string>
+    <string name="action_audio_translation">ترجمه گویا</string>
+    <string name="action_repeat">تکرار</string>
+    <string name="action_change_reciter">تغییر قاری</string>
+    <string name="notif_channel_name">سرویس نمایش نورآیه</string>
+    <string name="notif_channel_desc">برای نمایش آیه پس از باز کردن گوشی و دکمه توقف تا فردا</string>
+    <string name="notif_active_title">نورآیه فعال است</string>
+    <string name="notif_active_text">نمایش آیه بعد از باز کردن گوشی آماده است.</string>
+    <string name="notif_paused_text">نمایش تا فردا متوقف است.</string>
+    <string name="widget_description">نمایش وضعیت ختم و رفتن به آیه بعدی بدون نیاز به مجوز نمایش روی برنامه‌ها</string>
+    <string name="widget_today_default">امروز: ۰ آیه</string>
+    <string name="widget_loading">در حال آماده‌سازی…</string>
+    <string name="widget_open_app">باز کردن</string>
+    <string name="share_chooser_title">ارسال آیه</string>
+</resources>

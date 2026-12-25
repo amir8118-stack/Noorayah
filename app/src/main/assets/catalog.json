@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "content_version": 1,
+  "min_app_version": 1,
+  "base_url": "https://cdn.noorayah.ir/media/",
+  "reciters": [
+    {
+      "id": "parhizgar_64",
+      "name": "استاد شهریار پرهیزگار",
+      "style": "ترتیل",
+      "bitrate_kbps": 64,
+      "total_size_bytes": 0,
+      "path_pattern": "audio/reciters/parhizgar/{surah:03d}{ayah:03d}.mp3",
+      "bismillah_path": "audio/reciters/parhizgar/bismillah.mp3",
+      "manifest_path": "audio/reciters/parhizgar/manifest.json.gz"
+    },
+    {
+      "id": "minshawi_64",
+      "name": "استاد محمد صدیق منشاوی",
+      "style": "ترتیل",
+      "bitrate_kbps": 64,
+      "total_size_bytes": 0,
+      "path_pattern": "audio/reciters/minshawi/{surah:03d}{ayah:03d}.mp3",
+      "bismillah_path": "audio/reciters/minshawi/bismillah.mp3",
+      "manifest_path": "audio/reciters/minshawi/manifest.json.gz"
+    },
+    {
+      "id": "abdulbasit_64",
+      "name": "استاد عبدالباسط محمد عبدالصمد",
+      "style": "ترتیل",
+      "bitrate_kbps": 64,
+      "total_size_bytes": 0,
+      "path_pattern": "audio/reciters/abdulbasit/{surah:03d}{ayah:03d}.mp3",
+      "bismillah_path": "audio/reciters/abdulbasit/bismillah.mp3",
+      "manifest_path": "audio/reciters/abdulbasit/manifest.json.gz"
+    },
+    {
+      "id": "mansouri_64",
+      "name": "استاد کریم منصوری",
+      "style": "ترتیل",
+      "bitrate_kbps": 64,
+      "total_size_bytes": 0,
+      "path_pattern": "audio/reciters/mansouri/{surah:03d}{ayah:03d}.mp3",
+      "bismillah_path": "audio/reciters/mansouri/bismillah.mp3",
+      "manifest_path": "audio/reciters/mansouri/manifest.json.gz"
+    }
+  ],
+  "audio_translations": [
+    {
+      "id": "audio_fa_fooladvand",
+      "name": "ترجمه گویای فولادوند",
+      "style": "گویا",
+      "bitrate_kbps": 48,
+      "total_size_bytes": 0,
+      "path_pattern": "audio/translations/fooladvand/{surah:03d}{ayah:03d}.mp3",
+      "bismillah_path": "",
+      "manifest_path": "audio/translations/fooladvand/manifest.json.gz"
+    },
+    {
+      "id": "audio_fa_makarem",
+      "name": "ترجمه گویای مکارم شیرازی",
+      "style": "گویا",
+      "bitrate_kbps": 48,
+      "total_size_bytes": 0,
+      "path_pattern": "audio/translations/makarem/{surah:03d}{ayah:03d}.mp3",
+      "bismillah_path": "",
+      "manifest_path": "audio/translations/makarem/manifest.json.gz"
+    }
+  ],
+  "text_translations": [
+    {
+      "id": "fa_fooladvand",
+      "name": "ترجمه استاد فولادوند (داخلی)",
+      "type": "translation",
+      "version": 1,
+      "size_bytes": 0,
+      "sha256": "",
+      "download_path": "text/fa_fooladvand.json.gz"
+    },
+    {
+      "id": "fa_makarem",
+      "name": "ترجمه آیت‌الله مکارم شیرازی",
+      "type": "translation",
+      "version": 1,
+      "size_bytes": 0,
+      "sha256": "",
+      "download_path": "text/fa_makarem.json.gz"
+    },
+    {
+      "id": "fa_ansarian",
+      "name": "ترجمه استاد انصاریان",
+      "type": "translation",
+      "version": 1,
+      "size_bytes": 0,
+      "sha256": "",
+      "download_path": "text/fa_ansarian.json.gz"
+    },
+    {
+      "id": "fa_noor_tafsir",
+      "name": "نکات تفسیر نور (حجت‌الاسلام قرائتی)",
+      "type": "tafsir",
+      "version": 1,
+      "size_bytes": 0,
+      "sha256": "",
+      "download_path": "text/fa_noor_tafsir.json.gz"
+    }
+  ]
+}

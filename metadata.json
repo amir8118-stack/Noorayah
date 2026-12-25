@@ -1,0 +1,6 @@
+{
+  "name": "نورآیه",
+  "description": "اپ اندروید فارسی و آفلاین برای نمایش آیه پس از باز کردن گوشی، همراه با پیگیری ختم قرآن، تقویم شمسی، تاریخچه و نشان‌شده‌ها",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
